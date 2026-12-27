@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "autolookminer",
+  "version": "${version}",
+  "name": "AutoLookMiner",
+  "description": "Sabit dururken kayıtlı kamera yönleri arasında dönerek kazan istemci modu.",
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.autolookminer.AutoLookMiner"],
+    "modmenu": ["com.autolookminer.ModMenuIntegration"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "suggests": { "modmenu": "*" }
+}

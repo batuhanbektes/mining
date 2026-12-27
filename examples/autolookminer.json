@@ -1,0 +1,34 @@
+{
+  "defaultDuration": 40,
+  "loopMode": "LOOP",
+  "transition": "SMOOTH",
+  "smoothSpeed": 0.35,
+  "attackWhileTurning": false,
+  "yawJitter": 0.0,
+  "pitchJitter": 0.0,
+  "durationJitter": 0,
+  "pauseOnScreen": true,
+  "onDamage": "STOP",
+  "onMouse": "PAUSE",
+  "onMovement": "STOP",
+  "mouseThreshold": 2.0,
+  "resumeDelay": 40,
+  "maxDrift": 1.0,
+  "activeProfile": "farm_a",
+  "profiles": [
+    {
+      "name": "farm_a",
+      "steps": [
+        { "yaw": -45.0, "pitch": 20.0, "duration": 40 },
+        { "yaw": 45.0, "pitch": 20.0, "duration": 40 }
+      ]
+    },
+    {
+      "name": "tunnel_b",
+      "steps": [
+        { "yaw": 180.0, "pitch": 0.0, "duration": 60 },
+        { "yaw": 180.0, "pitch": 45.0, "duration": 60 }
+      ]
+    }
+  ]
+}
